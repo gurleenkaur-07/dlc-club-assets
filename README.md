@@ -1,10 +1,3 @@
-![DLC Club Assets Screenshot 1](<Screenshot 2026-01-29 233026.png>) 
-![DLC Club Assets Screenshot 2](<Screenshot 2026-01-29 233021.png>) 
-![DLC Club Assets Screenshot 3](<Screenshot 2026-01-29 233016.png>) 
-![DLC Club Assets Screenshot 4](<Screenshot 2026-01-29 233008.png>) 
-![DLC Club Assets Screenshot 5](<Screenshot 2026-01-29 233000.png>) 
-![DLC Club Assets Dashboard](<Screenshot 2026-01-29 232954.png>)
-
 # DLC Club Assets - Brand Asset Management System
 
 
@@ -80,3 +73,17 @@ This case study demonstrates proficiency in:
 - Integration of third-party libraries and frameworks
 - UI/UX design implementation
 - State management patterns in React applications
+
+## 📸 Screenshots
+
+![Screenshot 1](./screenshots/Screenshot%202026-01-29%20232954.png)
+
+![Screenshot 2](./screenshots/Screenshot%202026-01-29%20233000.png)
+
+![Screenshot 3](./screenshots/Screenshot%202026-01-29%20233008.png)
+
+![Screenshot 4](./screenshots/Screenshot%202026-01-29%20233016.png)
+
+![Screenshot 5](./screenshots/Screenshot%202026-01-29%20233021.png)
+
+![Screenshot 6](./screenshots/Screenshot%202026-01-29%20233026.png)
